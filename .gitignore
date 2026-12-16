@@ -1,0 +1,10 @@
+node_modules
+client/dist
+client/.vite
+server/uploads
+server/data/db.json
+server/data/mail.log
+.env
+.DS_Store
+*.log
+/cookies.txt
